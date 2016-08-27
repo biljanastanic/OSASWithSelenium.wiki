@@ -124,3 +124,5 @@ In this case, it is used waitForElementPresent (). It has waiting time and if af
 #Problems with Selenium and Firefox versions
 
 New users can experience some problems when running test cases from the application. The most common problem is related to a Firefox version. It is a good choice to use Firefox v21, because v22 have bugs with the newest version of Selenium IDE.
+
+_NOTE: The project has not been maintained since 2013._
